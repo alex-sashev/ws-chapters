@@ -2574,6 +2574,43 @@ msgstr "— Sin Chapter (país o Widows Sons Europe) —"
 msgid "Pick a chapter to post as that chapter (it also shows on the chapter page). With no chapter, the country chosen under Countries is shown. With no chapter and no country, the news is posted by Widows Sons Europe."
 msgstr "Elige un Chapter para publicar en nombre de ese Chapter (también se muestra en la página del Chapter). Sin Chapter, se muestra el país elegido en Países. Sin Chapter ni país, la noticia la publica Widows Sons Europe."
 
+#: plugins/ws-chapters/includes/seasonal-greeting.php:150
+msgid "Season's Greetings"
+msgstr "Felices Fiestas"
+
+#. translators: %d: the new year, e.g. 2027.
+#: plugins/ws-chapters/includes/seasonal-greeting.php:152
+msgid "To every brother, sister and family across our European chapters: thank you for a year on the road together. Ride safe into %d."
+msgstr "A cada hermano, hermana y familia de nuestros capítulos europeos: gracias por un año de carretera juntos. Buen viaje hacia %d."
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:153
+msgid "Holiday rides & events"
+msgstr "Rutas y eventos de las fiestas"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:154
+msgid "Find your chapter"
+msgstr "Encuentra tu capítulo"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:77
+msgid "Holiday greeting"
+msgstr "Felicitación de fiestas"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:80
+msgid "Automatic: 10 December until 3 January, 00:00 CET"
+msgstr "Automático: del 10 de diciembre al 3 de enero, 00:00 CET"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:81
+msgid "Always on"
+msgstr "Siempre activado"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:82
+msgid "Off"
+msgstr "Desactivado"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:88
+msgid "The top of the home page shows \"Season's Greetings\" with a short message instead of the usual title."
+msgstr "La parte superior de la página de inicio muestra «Felices Fiestas» con un breve mensaje en lugar del título habitual."
+
 #. translators: %d: minutes
 #: plugins/ws-chapters/includes/security.php:54
 msgid "Too many sign-in attempts. Please wait %d minutes, or ask for a new password."
@@ -2822,63 +2859,63 @@ msgstr "Logotipo del Chapter"
 msgid "Official chapter logo not yet provided"
 msgstr "Logotipo oficial del Chapter aún no proporcionado"
 
-#: plugins/ws-chapters/ws-chapters.php:433
+#: plugins/ws-chapters/ws-chapters.php:434
 msgid "No official file uploaded. The Widows Sons emblem will be displayed until the chapter uploads its own."
 msgstr "No se ha subido ningún archivo oficial. Se mostrará el emblema de los Widows Sons hasta que el Chapter suba el suyo."
 
-#: plugins/ws-chapters/ws-chapters.php:438
+#: plugins/ws-chapters/ws-chapters.php:439
 msgid "Replace"
 msgstr "Sustituir"
 
-#: plugins/ws-chapters/ws-chapters.php:438
+#: plugins/ws-chapters/ws-chapters.php:439
 msgid "Upload / select"
 msgstr "Subir / seleccionar"
 
-#: plugins/ws-chapters/ws-chapters.php:439 plugins/ws-chapters/includes/content-edit.php:170 plugins/ws-chapters/includes/sign-in.php:460
+#: plugins/ws-chapters/ws-chapters.php:440 plugins/ws-chapters/includes/content-edit.php:170 plugins/ws-chapters/includes/sign-in.php:460
 msgid "Remove"
 msgstr "Quitar"
 
-#: plugins/ws-chapters/ws-chapters.php:441
+#: plugins/ws-chapters/ws-chapters.php:442
 msgid "Upload the official chapter-supplied insignia at high resolution (prefer PNG or WebP with transparency). Do not edit, recolour or crop official artwork."
 msgstr "Sube las insignias oficiales proporcionadas por el Chapter en alta resolución (preferiblemente PNG o WebP con transparencia). No edites, cambies los colores ni recortes el material gráfico oficial."
 
-#: plugins/ws-chapters/ws-chapters.php:443
+#: plugins/ws-chapters/ws-chapters.php:444
 msgid "Only administrators with the relevant permissions may modify official insignia."
 msgstr "Solo los administradores con los permisos correspondientes pueden modificar las insignias oficiales."
 
-#: plugins/ws-chapters/ws-chapters.php:450
+#: plugins/ws-chapters/ws-chapters.php:451
 msgid "Official insignia"
 msgstr "Insignias oficiales"
 
-#: plugins/ws-chapters/ws-chapters.php:460
+#: plugins/ws-chapters/ws-chapters.php:461
 msgid "Location (for the map)"
 msgstr "Ubicación (para el mapa)"
 
-#: plugins/ws-chapters/ws-chapters.php:463 plugins/ws-chapters/includes/content-edit.php:320 plugins/ws-chapters/includes/forms.php:182 plugins/ws-chapters/includes/forms.php:387 plugins/ws-chapters/includes/front-edit.php:840
+#: plugins/ws-chapters/ws-chapters.php:464 plugins/ws-chapters/includes/content-edit.php:320 plugins/ws-chapters/includes/forms.php:182 plugins/ws-chapters/includes/forms.php:387 plugins/ws-chapters/includes/front-edit.php:840
 msgid "City"
 msgstr "Ciudad"
 
-#: plugins/ws-chapters/ws-chapters.php:464
+#: plugins/ws-chapters/ws-chapters.php:465
 msgid "Latitude (optional)"
 msgstr "Latitud (opcional)"
 
-#: plugins/ws-chapters/ws-chapters.php:465
+#: plugins/ws-chapters/ws-chapters.php:466
 msgid "Longitude (optional)"
 msgstr "Longitud (opcional)"
 
-#: plugins/ws-chapters/ws-chapters.php:478
+#: plugins/ws-chapters/ws-chapters.php:479
 msgid "Pin is at the coordinates entered above."
 msgstr "El marcador está en las coordenadas introducidas arriba."
 
-#: plugins/ws-chapters/ws-chapters.php:479
+#: plugins/ws-chapters/ws-chapters.php:480
 msgid "Pin is at the city, looked up automatically."
 msgstr "El marcador está en la ciudad, localizada automáticamente."
 
-#: plugins/ws-chapters/ws-chapters.php:480
+#: plugins/ws-chapters/ws-chapters.php:481
 msgid "No city yet: the pin is on the capital of the chapter's country."
 msgstr "Todavía no hay ciudad: el marcador está en la capital del país del Chapter."
 
-#: plugins/ws-chapters/ws-chapters.php:482
+#: plugins/ws-chapters/ws-chapters.php:483
 msgid "Enter the city and save: the map position is found automatically. Only fill in latitude/longitude to place the pin somewhere exact (e.g. right-click the meeting place in Google Maps to copy them). Without a city, the pin goes on the capital of the chapter's country."
 msgstr "Introduce la ciudad y guarda: la posición en el mapa se encuentra automáticamente. Rellena la latitud/longitud solo para colocar el marcador en un punto exacto (p. ej., haz clic derecho en el lugar de reunión en Google Maps para copiarlas). Sin ciudad, el marcador va a la capital del país del Chapter."
 
@@ -2898,15 +2935,15 @@ msgstr "Añadir Chapter"
 msgid "Edit chapter"
 msgstr "Editar Chapter"
 
-#: plugins/ws-chapters/ws-chapters.php:530 plugins/ws-chapters/ws-chapters.php:538 plugins/ws-chapters/ws-chapters.php:539 plugins/ws-chapters/includes/front-edit.php:48
+#: plugins/ws-chapters/ws-chapters.php:531 plugins/ws-chapters/ws-chapters.php:539 plugins/ws-chapters/ws-chapters.php:540 plugins/ws-chapters/includes/front-edit.php:48
 msgid "National logo"
 msgstr "Logotipo nacional"
 
-#: plugins/ws-chapters/ws-chapters.php:531 plugins/ws-chapters/ws-chapters.php:542
+#: plugins/ws-chapters/ws-chapters.php:532 plugins/ws-chapters/ws-chapters.php:543
 msgid "Flag (country code)"
 msgstr "Bandera (código de país)"
 
-#: plugins/ws-chapters/ws-chapters.php:533 plugins/ws-chapters/ws-chapters.php:544
+#: plugins/ws-chapters/ws-chapters.php:534 plugins/ws-chapters/ws-chapters.php:545
 msgid "Two-letter country code, e.g. bg, de, gb (gb-sct for Scotland, gb-eng England, gb-wls Wales). Used to show the flag."
 msgstr "Código de país de dos letras, p. ej., bg, de, gb (gb-sct para Escocia, gb-eng Inglaterra, gb-wls Gales). Se usa para mostrar la bandera."
 

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Widows Sons Chapters
  * Description: Widows Sons Europe: chapters and countries with official insignia, map of Europe, events, news, front-end editing, members' area (library, member list, profiles, member management) and branded emails.
- * Version:     1.0.25
+ * Version:     1.0.26
  * Text Domain: ws-chapters
  * License:     GPL-2.0-or-later
  *
@@ -412,6 +412,7 @@ require __DIR__ . '/includes/member-account.php';
 require __DIR__ . '/includes/sign-in.php';
 require __DIR__ . '/includes/app.php';
 require __DIR__ . '/includes/analytics.php';
+require __DIR__ . '/includes/seasonal-greeting.php';
 require __DIR__ . '/includes/member-feedback.php';
 require __DIR__ . '/includes/content-edit.php';
 require __DIR__ . '/includes/world-countries.php';

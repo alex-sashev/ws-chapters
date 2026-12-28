@@ -587,3 +587,22 @@ body:has(.ws-consent:not([hidden])) .ws-app-bar { display: none; }
 .ws-si-forgot { margin: .2rem 0 0; font-size: .9rem; }
 .ws-login label, .ws-login .ws-si-form p { margin-bottom: 0; }
 .ws-login input[type=email] { display: block; width: 100%; box-sizing: border-box; margin-top: .25rem; padding: .55rem .6rem; border: 1px solid #c3c4c7; border-radius: 3px; font: inherit; font-weight: 400; }
+
+/* ---------- Holiday greeting on the home page (1.0.26, includes/seasonal-greeting.php) ---------- */
+.ws-season {
+	position: relative; overflow: hidden; box-sizing: border-box; min-height: 640px; display: flex; align-items: center; justify-content: center;
+	padding: 5rem 1.5rem; text-align: center; color: var(--ws-on-dark, #F6F3EC);
+	background: var(--ws-ink, #0B0B0C) radial-gradient(ellipse at 50% 35%, #2b2416 0%, var(--ws-ink, #0B0B0C) 65%);
+}
+.ws-season::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2.5rem; height: 1px; background: linear-gradient(90deg, transparent, var(--ws-gold-dark, #8A6D2C), transparent); }
+.ws-season__star { position: absolute; height: auto; fill: var(--ws-gold, #C9A24A); }
+.ws-season__inner { position: relative; max-width: 46rem; }
+.ws-season__eyebrow { margin: 0; font-size: .85rem; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: var(--ws-gold, #C9A24A); }
+.ws-season__title {
+	margin: 1rem 0 0; font-family: var(--ws-display, 'Cinzel', serif); font-weight: 700; font-size: clamp(2.6rem, 7.5vw, 5.5rem); line-height: 1.02; text-transform: uppercase;
+	color: var(--ws-gold-light, #E3C77A); background: linear-gradient(180deg, var(--ws-gold-light, #E3C77A), var(--ws-gold, #C9A24A) 55%, var(--ws-gold-dark, #8A6D2C));
+	-webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.ws-season__lead { margin: 1.4rem auto 0; max-width: 38rem; font-size: clamp(1.05rem, 2.2vw, 1.3rem); line-height: 1.55; color: var(--ws-on-dark-2, #E3DCCD); }
+.ws-season__buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; margin: 2rem 0 0; }
+@media (max-width: 600px) { .ws-season { min-height: 520px; } .ws-season__star:nth-of-type(n+5) { display: none; } }
