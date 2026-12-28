@@ -4,6 +4,8 @@
  * so a page kept in a cache still starts and stops on time. Settings come from seasonal-greeting.php
  * (window.wsSeason: mode auto/on/off, start and end as "MM-DD", img = the plugin's assets folder).
  * To preview another day: add ?ws_season=2027-12-24 to any page address.
+ * The snow sits in the background (1.0.28): it shows on the page and section backgrounds but is
+ * cut away wherever there is text, a picture, a button, a box or the menu, so it passes behind them.
  */
 (function () {
 	'use strict';
@@ -84,6 +86,55 @@
 		}
 	})();
 
+	// What the snow passes behind: text, pictures, form fields, buttons and anything with its own
+	// background or border (cards, boxes), except section-wide backgrounds, which the snow falls on.
+	var TEXT = /^(P|H1|H2|H3|H4|H5|H6|LI|BLOCKQUOTE|FIGCAPTION|LABEL|DT|DD|TD|TH|PRE|ADDRESS)$/;
+	var MEDIA = /^(IMG|SVG|VIDEO|IFRAME|PICTURE|INPUT|SELECT|TEXTAREA|BUTTON|TABLE|OBJECT|EMBED)$/;
+	var solids = [];
+	function isSolid(el, cs) {
+		var tag = el.tagName.toUpperCase();
+		if (MEDIA.test(tag)) return true;
+		if (TEXT.test(tag)) return el.textContent.trim() !== '';
+		var r = el.getBoundingClientRect();
+		if (r.width === 0 || r.height === 0) return false;
+		var bg = cs.backgroundColor, painted = (bg && bg !== 'transparent' && !/,\s*0\)$/.test(bg)) || cs.backgroundImage !== 'none';
+		var framed = parseFloat(cs.borderTopWidth) > 0 && cs.borderTopStyle !== 'none' && parseFloat(cs.borderLeftWidth) > 0;
+		if (!painted && !framed) return false;
+		return r.width < document.documentElement.clientWidth * 0.9; // a full-width section is background
+	}
+	function collect() {
+		var found = [];
+		(function walk(el) {
+			for (var c = el.firstElementChild; c; c = c.nextElementSibling) {
+				if (c === canvas || c.className === 'ws-lights' || /^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE|LINK|META)$/i.test(c.tagName)) continue;
+				var cs = getComputedStyle(c);
+				if (cs.display === 'none' || cs.visibility === 'hidden') continue;
+				if (c === header || isSolid(c, cs)) {
+					found.push({ el: c, r: parseFloat(cs.borderTopLeftRadius) || 0 });
+				} else {
+					walk(c);
+				}
+			}
+		})(document.body);
+		solids = found;
+	}
+	function cutOut() {
+		ctx.save();
+		ctx.globalCompositeOperation = 'destination-out';
+		ctx.globalAlpha = 1;
+		ctx.shadowColor = 'transparent';
+		ctx.fillStyle = '#000';
+		ctx.beginPath();
+		solids.forEach(function (s) {
+			var b = s.el.getBoundingClientRect();
+			if (b.bottom < 0 || b.top > h || b.width === 0 || b.height === 0) return;
+			if (s.r && ctx.roundRect) ctx.roundRect(b.left, b.top, b.width, b.height, Math.min(s.r, b.height / 2));
+			else ctx.rect(b.left, b.top, b.width, b.height);
+		});
+		ctx.fill();
+		ctx.restore();
+	}
+
 	var w, h, flakes = [], last = 0;
 	function size() {
 		var r = Math.min(window.devicePixelRatio || 1, 2), oldW = w;
@@ -128,10 +179,17 @@
 			}
 			ctx.restore();
 		});
+		cutOut();
 	}
+	collect();
 	size();
-	window.addEventListener('resize', size);
-	if (still) return; // reduce motion: the snow stays where it is
+	window.addEventListener('resize', function () { collect(); size(); });
+	window.addEventListener('load', collect);
+	setTimeout(collect, 2500); // late images and content
+	if (still) { // reduce motion: the snow stays where it is
+		window.addEventListener('scroll', function () { draw(0); }, { passive: true });
+		return;
+	}
 	requestAnimationFrame(function tick(t) {
 		if (!document.hidden) draw(Math.min(0.05, (t - last) / 1000));
 		last = t;

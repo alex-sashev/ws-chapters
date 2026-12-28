@@ -611,7 +611,7 @@ body:has(.ws-consent:not([hidden])) .ws-app-bar { display: none; }
 .ws-lights::before { background-image: var(--ws-lights-a); }
 .ws-lights::after { background-image: var(--ws-lights-b); animation-delay: -1.2s; }
 @keyframes ws-lights-blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
-.ws-snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; }
+.ws-snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; } /* drawn on top, but cut away over text, pictures, buttons and boxes (ws-season.js) */
 @media (max-width: 600px) { .ws-header > .ws-lights { height: 36px; } .ws-lights, .ws-lights::before, .ws-lights::after { background-size: 225px 36px; } }
 @media (prefers-reduced-motion: reduce) { .ws-lights::before, .ws-lights::after { animation: none; } }
 @media print { .ws-lights, .ws-snow { display: none; } }
