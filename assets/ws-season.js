@@ -6,6 +6,8 @@
  * To preview another day: add ?ws_season=2027-12-24 to any page address.
  * The snow sits in the background (1.0.28): it shows on the page and section backgrounds but is
  * cut away wherever there is text, a picture, a button, a box or the menu, so it passes behind them.
+ * Text is cut out line by line, tight to the words (1.0.29). In the footer and in the home page
+ * greeting the snow falls over everything.
  */
 (function () {
 	'use strict';
@@ -94,7 +96,7 @@
 	function isSolid(el, cs) {
 		var tag = el.tagName.toUpperCase();
 		if (MEDIA.test(tag)) return true;
-		if (TEXT.test(tag)) return el.textContent.trim() !== '';
+		if (TEXT.test(tag)) return el.textContent.trim() !== '' ? 'text' : false;
 		var r = el.getBoundingClientRect();
 		if (r.width === 0 || r.height === 0) return false;
 		var bg = cs.backgroundColor, painted = (bg && bg !== 'transparent' && !/,\s*0\)$/.test(bg)) || cs.backgroundImage !== 'none';
@@ -102,22 +104,33 @@
 		if (!painted && !framed) return false;
 		return r.width < document.documentElement.clientWidth * 0.9; // a full-width section is background
 	}
+	var OPEN = 'footer, .ws-footer, .ws-season'; // the snow falls over these whole
+	function bareText(el) {
+		for (var n = el.firstChild; n; n = n.nextSibling) {
+			if (n.nodeType === 3 && n.nodeValue.trim() !== '') return true;
+		}
+		return false;
+	}
 	function collect() {
 		var found = [];
 		(function walk(el) {
 			for (var c = el.firstElementChild; c; c = c.nextElementSibling) {
 				if (c === canvas || c.className === 'ws-lights' || /^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE|LINK|META)$/i.test(c.tagName)) continue;
+				if (c.matches && c.matches(OPEN)) continue;
 				var cs = getComputedStyle(c);
 				if (cs.display === 'none' || cs.visibility === 'hidden') continue;
-				if (c === header || isSolid(c, cs)) {
-					found.push({ el: c, r: parseFloat(cs.borderTopLeftRadius) || 0 });
+				var kind = c === header ? true : isSolid(c, cs);
+				if (kind) {
+					found.push({ el: c, text: kind === 'text', r: parseFloat(cs.borderTopLeftRadius) || 0 });
 				} else {
+					if (bareText(c)) found.push({ el: c, text: true, r: 0 }); // words straight in a box
 					walk(c);
 				}
 			}
 		})(document.body);
 		solids = found;
 	}
+	var range = document.createRange();
 	function cutOut() {
 		ctx.save();
 		ctx.globalCompositeOperation = 'destination-out';
@@ -128,6 +141,15 @@
 		solids.forEach(function (s) {
 			var b = s.el.getBoundingClientRect();
 			if (b.bottom < 0 || b.top > h || b.width === 0 || b.height === 0) return;
+			if (s.text) { // only the lines of words, not the empty width of the block
+				range.selectNodeContents(s.el);
+				var lines = range.getClientRects();
+				for (var i = 0; i < lines.length; i++) {
+					var l = lines[i];
+					if (l.width > 0 && l.height > 0) ctx.rect(l.left - 2, l.top, l.width + 4, l.height);
+				}
+				return;
+			}
 			if (s.r && ctx.roundRect) ctx.roundRect(b.left, b.top, b.width, b.height, Math.min(s.r, b.height / 2));
 			else ctx.rect(b.left, b.top, b.width, b.height);
 		});
