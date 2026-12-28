@@ -2574,42 +2574,64 @@ msgstr "— Aucun Chapter (pays ou Widows Sons Europe) —"
 msgid "Pick a chapter to post as that chapter (it also shows on the chapter page). With no chapter, the country chosen under Countries is shown. With no chapter and no country, the news is posted by Widows Sons Europe."
 msgstr "Choisissez un Chapter pour publier au nom de ce Chapter (l'actualité apparaît aussi sur sa page). Sans Chapter, c'est le pays choisi sous Pays qui est affiché. Sans Chapter ni pays, l'actualité est publiée par Widows Sons Europe."
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:150
-msgid "Season's Greetings"
-msgstr "Joyeuses fêtes"
+#: plugins/ws-chapters/includes/seasonal-greeting.php:103
+msgid "The top of the home page shows a Christmas and New Year greeting instead of the usual title, and every page gets lights under the menu and falling snow."
+msgstr "En haut de la page d'accueil, un message de Noël et du Nouvel An remplace le titre habituel, et chaque page reçoit des guirlandes lumineuses sous le menu et de la neige qui tombe."
+
+#. translators: %d: the year of this Christmas, e.g. 2026.
+#: plugins/ws-chapters/includes/seasonal-greeting.php:163
+msgid "Christmas %d"
+msgstr "Noël %d"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:164
+msgid "Merry Christmas"
+msgstr "Joyeux Noël"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:165
+msgid "To every brother, sister and family across our European chapters: peace at home, warmth at the table and safe roads this Christmas."
+msgstr "À chaque frère, sœur et famille de nos chapters européens : la paix à la maison, la chaleur à table et des routes sûres en ce Noël."
 
 #. translators: %d: the new year, e.g. 2027.
-#: plugins/ws-chapters/includes/seasonal-greeting.php:152
-msgid "To every brother, sister and family across our European chapters: thank you for a year on the road together. Ride safe into %d."
-msgstr "À chaque frère, sœur et famille de nos chapitres européens : merci pour cette année de route partagée. Bonne route vers %d."
+#: plugins/ws-chapters/includes/seasonal-greeting.php:169
+msgid "Ride safe into %d"
+msgstr "Roulez prudemment vers %d"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:153
+#: plugins/ws-chapters/includes/seasonal-greeting.php:170
+msgid "Thank you for a year on the road together. However you see the old year out, get home safe. See you at the first ride of the new one."
+msgstr "Merci pour une année de route ensemble. Quelle que soit votre façon de dire adieu à l'année, rentrez bien. Rendez-vous à la première balade de la nouvelle année."
+
+#. translators: %d: the new year, e.g. 2027.
+#: plugins/ws-chapters/includes/seasonal-greeting.php:174
+msgid "Happy New Year %d"
+msgstr "Bonne année %d"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:175
+msgid "A new year, new roads, the same brotherhood. Health, good company and many safe miles to every brother, sister and family."
+msgstr "Une nouvelle année, de nouvelles routes, la même fraternité. Santé, bonne compagnie et de nombreux kilomètres en sécurité à chaque frère, sœur et famille."
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:182
 msgid "Holiday rides & events"
 msgstr "Balades et événements des fêtes"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:154
+#: plugins/ws-chapters/includes/seasonal-greeting.php:183
 msgid "Find your chapter"
 msgstr "Trouver votre chapitre"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:77
+#: plugins/ws-chapters/includes/seasonal-greeting.php:92
 msgid "Holiday greeting"
 msgstr "Vœux des fêtes"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:80
-msgid "Automatic: 10 December until 3 January, 00:00 CET"
-msgstr "Automatique : du 10 décembre au 3 janvier, 00 h 00 CET"
+#: plugins/ws-chapters/includes/seasonal-greeting.php:95
+msgid "Automatic: 7 December until 7 January, 00:00 CET"
+msgstr "Automatique : du 7 décembre au 7 janvier, 00 h 00 CET"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:81
+#: plugins/ws-chapters/includes/seasonal-greeting.php:96
 msgid "Always on"
 msgstr "Toujours activé"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:82
+#: plugins/ws-chapters/includes/seasonal-greeting.php:97
 msgid "Off"
 msgstr "Désactivé"
-
-#: plugins/ws-chapters/includes/seasonal-greeting.php:88
-msgid "The top of the home page shows \"Season's Greetings\" with a short message instead of the usual title."
-msgstr "Le haut de la page d’accueil affiche « Joyeuses fêtes » avec un court message à la place du titre habituel."
 
 #. translators: %d: minutes
 #: plugins/ws-chapters/includes/security.php:54

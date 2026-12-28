@@ -2574,42 +2574,64 @@ msgstr "— Χωρίς Chapter (χώρα ή Widows Sons Europe) —"
 msgid "Pick a chapter to post as that chapter (it also shows on the chapter page). With no chapter, the country chosen under Countries is shown. With no chapter and no country, the news is posted by Widows Sons Europe."
 msgstr "Επίλεξε ένα Chapter για να δημοσιεύσεις ως αυτό το Chapter (εμφανίζεται και στη σελίδα του Chapter). Χωρίς Chapter, εμφανίζεται η χώρα που έχει επιλεγεί στις Χώρες. Χωρίς Chapter και χωρίς χώρα, το νέο δημοσιεύεται από το Widows Sons Europe."
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:150
-msgid "Season's Greetings"
-msgstr "Χρόνια Πολλά"
+#: plugins/ws-chapters/includes/seasonal-greeting.php:103
+msgid "The top of the home page shows a Christmas and New Year greeting instead of the usual title, and every page gets lights under the menu and falling snow."
+msgstr "Στην κορυφή της αρχικής σελίδας εμφανίζεται χριστουγεννιάτικη και πρωτοχρονιάτικη ευχή αντί για τον συνηθισμένο τίτλο, και κάθε σελίδα έχει λαμπάκια κάτω από το μενού και χιόνι που πέφτει."
+
+#. translators: %d: the year of this Christmas, e.g. 2026.
+#: plugins/ws-chapters/includes/seasonal-greeting.php:163
+msgid "Christmas %d"
+msgstr "Χριστούγεννα %d"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:164
+msgid "Merry Christmas"
+msgstr "Καλά Χριστούγεννα"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:165
+msgid "To every brother, sister and family across our European chapters: peace at home, warmth at the table and safe roads this Christmas."
+msgstr "Σε κάθε αδελφό, αδελφή και οικογένεια των ευρωπαϊκών chapter μας: ειρήνη στο σπίτι, ζεστασιά στο τραπέζι και ασφαλείς δρόμους αυτά τα Χριστούγεννα."
 
 #. translators: %d: the new year, e.g. 2027.
-#: plugins/ws-chapters/includes/seasonal-greeting.php:152
-msgid "To every brother, sister and family across our European chapters: thank you for a year on the road together. Ride safe into %d."
-msgstr "Σε κάθε αδελφό, αδελφή και οικογένεια στα ευρωπαϊκά μας chapters: ευχαριστούμε για μια χρονιά μαζί στον δρόμο. Καλό και ασφαλές ταξίδι προς το %d."
+#: plugins/ws-chapters/includes/seasonal-greeting.php:169
+msgid "Ride safe into %d"
+msgstr "Με ασφάλεια στο %d"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:153
+#: plugins/ws-chapters/includes/seasonal-greeting.php:170
+msgid "Thank you for a year on the road together. However you see the old year out, get home safe. See you at the first ride of the new one."
+msgstr "Ευχαριστούμε για μια χρονιά μαζί στον δρόμο. Όπως κι αν αποχαιρετήσετε τον παλιό χρόνο, γυρίστε σπίτι με ασφάλεια. Τα λέμε στην πρώτη βόλτα της νέας χρονιάς."
+
+#. translators: %d: the new year, e.g. 2027.
+#: plugins/ws-chapters/includes/seasonal-greeting.php:174
+msgid "Happy New Year %d"
+msgstr "Καλή Χρονιά %d"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:175
+msgid "A new year, new roads, the same brotherhood. Health, good company and many safe miles to every brother, sister and family."
+msgstr "Νέα χρονιά, νέοι δρόμοι, η ίδια αδελφότητα. Υγεία, καλή παρέα και πολλά ασφαλή χιλιόμετρα σε κάθε αδελφό, αδελφή και οικογένεια."
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:182
 msgid "Holiday rides & events"
 msgstr "Εορταστικές βόλτες και εκδηλώσεις"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:154
+#: plugins/ws-chapters/includes/seasonal-greeting.php:183
 msgid "Find your chapter"
 msgstr "Βρείτε το chapter σας"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:77
+#: plugins/ws-chapters/includes/seasonal-greeting.php:92
 msgid "Holiday greeting"
 msgstr "Εορταστικές ευχές"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:80
-msgid "Automatic: 10 December until 3 January, 00:00 CET"
-msgstr "Αυτόματα: από 10 Δεκεμβρίου έως 3 Ιανουαρίου, 00:00 CET"
+#: plugins/ws-chapters/includes/seasonal-greeting.php:95
+msgid "Automatic: 7 December until 7 January, 00:00 CET"
+msgstr "Αυτόματα: από 7 Δεκεμβρίου έως 7 Ιανουαρίου, 00:00 CET"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:81
+#: plugins/ws-chapters/includes/seasonal-greeting.php:96
 msgid "Always on"
 msgstr "Πάντα ενεργό"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:82
+#: plugins/ws-chapters/includes/seasonal-greeting.php:97
 msgid "Off"
 msgstr "Ανενεργό"
-
-#: plugins/ws-chapters/includes/seasonal-greeting.php:88
-msgid "The top of the home page shows \"Season's Greetings\" with a short message instead of the usual title."
-msgstr "Στο πάνω μέρος της αρχικής σελίδας εμφανίζεται «Χρόνια Πολλά» με ένα σύντομο μήνυμα αντί για τον συνηθισμένο τίτλο."
 
 #. translators: %d: minutes
 #: plugins/ws-chapters/includes/security.php:54

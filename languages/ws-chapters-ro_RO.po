@@ -2577,42 +2577,64 @@ msgstr "— Fără chapter (țară sau Widows Sons Europe) —"
 msgid "Pick a chapter to post as that chapter (it also shows on the chapter page). With no chapter, the country chosen under Countries is shown. With no chapter and no country, the news is posted by Widows Sons Europe."
 msgstr "Alege un chapter pentru a publica în numele acelui chapter (apare și pe pagina chapterului). Fără chapter, este afișată țara aleasă la Țări. Fără chapter și fără țară, știrea este publicată de Widows Sons Europe."
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:150
-msgid "Season's Greetings"
-msgstr "Sărbători Fericite"
+#: plugins/ws-chapters/includes/seasonal-greeting.php:103
+msgid "The top of the home page shows a Christmas and New Year greeting instead of the usual title, and every page gets lights under the menu and falling snow."
+msgstr "În partea de sus a paginii principale apare o urare de Crăciun și Anul Nou în locul titlului obișnuit, iar fiecare pagină primește luminițe sub meniu și zăpadă care cade."
+
+#. translators: %d: the year of this Christmas, e.g. 2026.
+#: plugins/ws-chapters/includes/seasonal-greeting.php:163
+msgid "Christmas %d"
+msgstr "Crăciun %d"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:164
+msgid "Merry Christmas"
+msgstr "Crăciun Fericit"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:165
+msgid "To every brother, sister and family across our European chapters: peace at home, warmth at the table and safe roads this Christmas."
+msgstr "Fiecărui frate, fiecărei surori și familii din chapterele noastre europene: pace acasă, căldură la masă și drumuri sigure în acest Crăciun."
 
 #. translators: %d: the new year, e.g. 2027.
-#: plugins/ws-chapters/includes/seasonal-greeting.php:152
-msgid "To every brother, sister and family across our European chapters: thank you for a year on the road together. Ride safe into %d."
-msgstr "Fiecărui frate, fiecărei surori și familii din chapterele noastre europene: mulțumim pentru un an petrecut împreună pe drum. Drum bun și sigur spre %d."
+#: plugins/ws-chapters/includes/seasonal-greeting.php:169
+msgid "Ride safe into %d"
+msgstr "Drum bun spre %d"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:153
+#: plugins/ws-chapters/includes/seasonal-greeting.php:170
+msgid "Thank you for a year on the road together. However you see the old year out, get home safe. See you at the first ride of the new one."
+msgstr "Vă mulțumim pentru un an împreună pe drum. Oricum ați petrece sfârșitul de an, ajungeți acasă în siguranță. Ne vedem la prima tură din noul an."
+
+#. translators: %d: the new year, e.g. 2027.
+#: plugins/ws-chapters/includes/seasonal-greeting.php:174
+msgid "Happy New Year %d"
+msgstr "La mulți ani %d"
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:175
+msgid "A new year, new roads, the same brotherhood. Health, good company and many safe miles to every brother, sister and family."
+msgstr "Un an nou, drumuri noi, aceeași frăție. Sănătate, companie bună și mulți kilometri în siguranță fiecărui frate, fiecărei surori și familii."
+
+#: plugins/ws-chapters/includes/seasonal-greeting.php:182
 msgid "Holiday rides & events"
 msgstr "Ture și evenimente de sărbători"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:154
+#: plugins/ws-chapters/includes/seasonal-greeting.php:183
 msgid "Find your chapter"
 msgstr "Găsește-ți chapterul"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:77
+#: plugins/ws-chapters/includes/seasonal-greeting.php:92
 msgid "Holiday greeting"
 msgstr "Urare de sărbători"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:80
-msgid "Automatic: 10 December until 3 January, 00:00 CET"
-msgstr "Automat: 10 decembrie – 3 ianuarie, ora 00:00 CET"
+#: plugins/ws-chapters/includes/seasonal-greeting.php:95
+msgid "Automatic: 7 December until 7 January, 00:00 CET"
+msgstr "Automat: 7 decembrie – 7 ianuarie, ora 00:00 CET"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:81
+#: plugins/ws-chapters/includes/seasonal-greeting.php:96
 msgid "Always on"
 msgstr "Mereu activ"
 
-#: plugins/ws-chapters/includes/seasonal-greeting.php:82
+#: plugins/ws-chapters/includes/seasonal-greeting.php:97
 msgid "Off"
 msgstr "Dezactivat"
-
-#: plugins/ws-chapters/includes/seasonal-greeting.php:88
-msgid "The top of the home page shows \"Season's Greetings\" with a short message instead of the usual title."
-msgstr "Partea de sus a paginii principale afișează „Sărbători Fericite” cu un scurt mesaj în locul titlului obișnuit."
 
 #. translators: %d: minutes
 #: plugins/ws-chapters/includes/security.php:54

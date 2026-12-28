@@ -588,14 +588,13 @@ body:has(.ws-consent:not([hidden])) .ws-app-bar { display: none; }
 .ws-login label, .ws-login .ws-si-form p { margin-bottom: 0; }
 .ws-login input[type=email] { display: block; width: 100%; box-sizing: border-box; margin-top: .25rem; padding: .55rem .6rem; border: 1px solid #c3c4c7; border-radius: 3px; font: inherit; font-weight: 400; }
 
-/* ---------- Holiday greeting on the home page (1.0.26, includes/seasonal-greeting.php) ---------- */
+/* ---------- Holiday season: greeting on the home page (1.0.26), lights and snow (1.0.27); includes/seasonal-greeting.php, ws-season.js ---------- */
 .ws-season {
 	position: relative; overflow: hidden; box-sizing: border-box; min-height: 640px; display: flex; align-items: center; justify-content: center;
 	padding: 5rem 1.5rem; text-align: center; color: var(--ws-on-dark, #F6F3EC);
 	background: var(--ws-ink, #0B0B0C) radial-gradient(ellipse at 50% 35%, #2b2416 0%, var(--ws-ink, #0B0B0C) 65%);
 }
 .ws-season::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2.5rem; height: 1px; background: linear-gradient(90deg, transparent, var(--ws-gold-dark, #8A6D2C), transparent); }
-.ws-season__star { position: absolute; height: auto; fill: var(--ws-gold, #C9A24A); }
 .ws-season__inner { position: relative; max-width: 46rem; }
 .ws-season__eyebrow { margin: 0; font-size: .85rem; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: var(--ws-gold, #C9A24A); }
 .ws-season__title {
@@ -605,4 +604,14 @@ body:has(.ws-consent:not([hidden])) .ws-app-bar { display: none; }
 }
 .ws-season__lead { margin: 1.4rem auto 0; max-width: 38rem; font-size: clamp(1.05rem, 2.2vw, 1.3rem); line-height: 1.55; color: var(--ws-on-dark-2, #E3DCCD); }
 .ws-season__buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; margin: 2rem 0 0; }
-@media (max-width: 600px) { .ws-season { min-height: 520px; } .ws-season__star:nth-of-type(n+5) { display: none; } }
+@media (max-width: 600px) { .ws-season { min-height: 520px; } }
+.ws-header { position: relative; }
+.ws-header > .ws-lights { position: absolute; left: 0; right: 0; top: 100%; max-width: none !important; width: auto; margin: 0 !important; height: 48px; pointer-events: none; background: var(--ws-lights-wire) left top / 300px 48px repeat-x; }
+.ws-lights::before, .ws-lights::after { content: ""; position: absolute; inset: 0; background: left top / 300px 48px repeat-x; animation: ws-lights-blink 2.4s ease-in-out infinite; }
+.ws-lights::before { background-image: var(--ws-lights-a); }
+.ws-lights::after { background-image: var(--ws-lights-b); animation-delay: -1.2s; }
+@keyframes ws-lights-blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+.ws-snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; }
+@media (max-width: 600px) { .ws-header > .ws-lights { height: 36px; } .ws-lights, .ws-lights::before, .ws-lights::after { background-size: 225px 36px; } }
+@media (prefers-reduced-motion: reduce) { .ws-lights::before, .ws-lights::after { animation: none; } }
+@media print { .ws-lights, .ws-snow { display: none; } }
